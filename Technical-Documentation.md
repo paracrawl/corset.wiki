@@ -65,9 +65,9 @@ config=solrconfig.xml
 ### Creating new collections
 
 In order to create a new collection for a new corpus, follow these steps:
-* 1. Go to the web interface of your Solr  instance 
-* 2. Click `Core admin`, and then `Add core`
-* 3. Fill the form in, making sure to point to the  appropiate  `schema.xml` file.
+* 1: Go to the web interface of your Solr  instance 
+* 2: Click `Core admin`, and then `Add core`
+* 3: Fill the form in, making sure to point to the  appropiate  `schema.xml` file.
 
 Make sure that `instanceDir` and `dataDir` exist before proceeding.
 
