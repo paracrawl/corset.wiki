@@ -89,18 +89,18 @@ Corset is not only designed to search terms or words in corpora: you can upload 
 [[https://github.com/paracrawl/corset/blob/master/images/create.png]]
 
 
-* 1. First, select the sample text that you want to base your corset on. We name these kind of corpora **sample or query corpora**. It can be monolingual (either  the source or target language your are aiming at) or bilingual (either source-target or target-source); stored in a TXT, TSV (tab-separated values) or TMX (translation memory) format. In case it is a TXT or TSV, each line must contain a single sentence (if it's monolingual) or two sentences (source and target) separated with a tab for TSV in case of bilingual. Please note that, in case you upload more than 10.000 sentences, only the first 10.000 will be taken into account. This corpus will be removed from our systems as soon as we are done processing it, so **it won't be shared with anyone** (not even with you!)
+* 1: First, select the sample text that you want to base your corset on. We name these kind of corpora **sample or query corpora**. It can be monolingual (either  the source or target language your are aiming at) or bilingual (either source-target or target-source); stored in a TXT, TSV (tab-separated values) or TMX (translation memory) format. In case it is a TXT or TSV, each line must contain a single sentence (if it's monolingual) or two sentences (source and target) separated with a tab for TSV in case of bilingual. Please note that, in case you upload more than 10.000 sentences, only the first 10.000 will be taken into account. This corpus will be removed from our systems as soon as we are done processing it, so **it won't be shared with anyone** (not even with you!)
 
-* 2. Set a name for your custom corset.
+* 2: Set a name for your custom corset.
 
-* 3. Select the topic that best suits the sample text that you uploaded. It can be technical, legal, financial...
+* 3: Select the topic that best suits the sample text that you uploaded. It can be technical, legal, financial...
 
-* 4. Select the size of the Corset; this is: small (10.000 sentences), medium (100.000) or large (1 million)
+* 4: Select the size of the Corset; this is: small (10.000 sentences), medium (100.000) or large (1 million)
 
-* 5. Select the source language...
-* 6. ... and the target language.
-* 7. Choose an available corpus for the languages you set.
-* 8.  Select a format for your corset: TSV for a tab-separated file, or TMX for a translation memory.
+* 5: Select the source language...
+* 6: ... and the target language.
+* 7: Choose an available corpus for the languages you set.
+* 8:  Select a format for your corset: TSV for a tab-separated file, or TMX for a translation memory.
 
 Then, click "Upload and generate", and your search for similar sentences to made up your corset will be launched!
 
@@ -144,7 +144,7 @@ Corsets are the custom corpora we build for you, based on a query corpus you upl
 
 ## See also
 
-* [Technical documentation](Technical documentation)
+* [[Technical documentation|Technical documentation]]
 
 ___
 
