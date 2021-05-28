@@ -110,7 +110,7 @@ In the example depicted in the image above, we upload a corpus called "climbing.
 
 In the "Get corpora" page you can see two tables: "Your corsets" and "Shared corsets".
 
-[[https://github.com/paracrawl/corset/blob/master/images/corset_logo.png]]
+[[https://github.com/paracrawl/corset/blob/master/images/get.png]]
 
 In "**Your corsets**", you can see all your corset requests, with their status (Working, Ready...), their metadata, etc. For each corset, you can download it, preview it, share/hide it or remove it. When a corset is shared, other users can see it or download it. If it's not shared, you are the only one who can view it. You can share and unshare a corset at any time, any times you want.
 
