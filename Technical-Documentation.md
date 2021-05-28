@@ -105,8 +105,8 @@ In Corset, a PostgreSQL database is used. It's generated through a script when f
 
 **TO DO**: ERD here!
 
-## Front end API
-Documentation on front-end API can be found here: [[Front end and API|Front end and API]]
+## Front end and API
+Documentation on front-end and API can be found here: [[Front end and API|Front end and API]]
 
 ## Deployment
 Information on Corset deployment is here: [[Deployment|Deployment]]
