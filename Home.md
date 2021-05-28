@@ -1,4 +1,4 @@
 **CONTENT**
 
-* [[User guide|ser guide]]
+* [[User guide|User guide]]
 * [[Technical Documentation|Technical Documentation]]
