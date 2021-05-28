@@ -93,10 +93,10 @@ For example:
 python3.7 txt2solr.py -c http://localhost:20000/solr/paracrawl-en-es -p EN-ES --liteformat  paracrawl.en-es.tsv -u solrusr -w solrpwd
 ```
 
-You can get more information about `txt2solr.py` here:  [txt2solr.py|txt2solr.py]
+You can get more information about `txt2solr.py` here:  [[txt2solr.py|txt2solr.py]]
 
 
-The script used in order to select sentences from Solr based in a query text is called `miracle.py`, and is located in  `/scripts`. Learn more about it here: [Miracle|Miracle]
+The script used in order to select sentences from Solr based in a query text is called `miracle.py`, and is located in  `/scripts`. Learn more about it here: [[Miracle|Miracle]]
 
 ## Database
 
@@ -106,7 +106,7 @@ In Corset, a PostgreSQL database is used. It's generated through a script when f
 **TO DO**: ERD here!
 
 ## Front end API
-Documentation on front-end API can be found here: [Front end and API|Front end and API]
+Documentation on front-end API can be found here: [[Front end and API|Front end and API]]
 
 ## Deployment
-Information on Corset deployment is here: [Deployment|Deployment]
+Information on Corset deployment is here: [[Deployment|Deployment]]
