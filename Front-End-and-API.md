@@ -261,16 +261,16 @@ The available API endpoints are described in the following table.
     </tbody>
 </table>
 
-## Generating Corsets
+## Generating corsets
 
 Corsets are generated in a Celery task. This allows for parallel corset generation,
 process monitoring and non-blocking concurrent requests.
 
-The process of generating a Corset is as follows:
+The process of generating a corset is as follows:
 
-1. User fills the Query form and provides a set of sentences to generate the Corset from.
+1. User fills the Query form and provides a set of sentences to generate the corset from.
 2. The user-provided data is sent through the API to the backend. 
-3. The Corset is generated inside a Celery task.
-4. While the Corset is being generated, the front-end requests the process status
+3. The corset is generated inside a Celery task.
+4. While the corset is being generated, the front-end requests the process status
 in a certain interval, and displays that status to the user.
-5. Once the Corset is generated, the process is tagged as ready.
+5. Once the corset is generated, the process is tagged as ready.
