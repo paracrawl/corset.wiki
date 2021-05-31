@@ -131,7 +131,7 @@ You can also see a list of jobs (running or ready), and a form to add new base c
 
 Now, what to do with your corsets? Just a couple of ideas:
 
-1. **Get a translation memory:** if you need to translate a file, and have not a translation memory, you may use Corset to generate a tiny one (small, already accounting for 10k sentences). Once you have your corset, you can upload it to your preferred CAT tool, provided that they accept 10k-sized sentence files in either TMX or TSV formats. 
+1. **Get a translation memory:** if you need to translate a file, and do not have a translation memory, you may use Corset to generate a tiny one (small, already accounting for 10k sentences). Once you have your corset, you can upload it to your preferred CAT tool, provided that they accept 10k-sized sentence files in either TMX or TSV formats. 
 
 2. **Enhance an MT system:** if you need up to 1M parallel sentences that are "similar" to a sample corpus you may have at hand, use Corset to generate them and add them to your training, validation or test corpora. Remember that Corset can generate very small files of 10k sentences (maybe useful as test sets?), medium-sized (100k) or up to 1M parallel sentences.
 
