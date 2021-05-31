@@ -102,8 +102,7 @@ The script used in order to select sentences from Solr based in a query/sample t
 
 In Corset, a PostgreSQL database is used. It's generated through a script when first starting the `dp-postgres` container, by following `docker-entrypoint-initdb.d/dpdb_initdb.sql`.
 
-
-**TO DO**: ERD here!
+[[https://github.com/paracrawl/corset/blob/master/images/erd.png]]
 
 ## Front end and API
 Documentation on front-end and API can be found here: [[Front end and API|Front end and API]]
