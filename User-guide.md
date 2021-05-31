@@ -29,6 +29,7 @@ Here are some highlights of what you will find in Corset:
 - [Create corpora](#create-corpora)
 - [Get corpora](#get-corpora)
 - [Admin panel](#admin-panel)
+- [Using corsets](#using-corsets)
 - [Glossary](#glossary)
 - [See also](#see-also)
 
@@ -125,6 +126,27 @@ In case you are an **admin** of Corset (congratulations!) you will be able to se
 In this page, you can see the **status** of the machine Corset is running on; for example CPU load, memory usage and disk usage.
 
 You can also see a list of jobs (running or ready), and a form to add new base corpora. When adding **new base corpora**, remember that this form ONLY registers the corpus in the Corset system. You need to add the collection core to Solr by hand (see the [Technical Documentation](Technical Documentation) for further information). Make sure the "Solr collection" matches exactly the name the collection has in your Solr.
+
+## Using corsets
+
+Now, what to do with your corsets? 
+
+To get a translation memory: if you need to translate a file, and have not a translation memory, you may use Corset to generate a tiny one (small, already accounting for 10k sentences). Once you have your corset, you can upload it to your preferred CAT tool, provided that they accept 10k-sized sentence files in either TMX or TSV formats. 
+
+To enhance an MT system: if you need up to 1M parallel sentences that are "similar" to a sample corpus you may have at hand, use Corset to generate them and add them to your training, validation or test corpora. Remember that Corset can generate very small files of 10k sentences (maybe useful as test sets?), medium-sized (100k) or up to 1M parallel sentences.
+
+On our try, we trained an English-to-Italian systems with ECB corpus and TED talks (up to 500k sentences mixing both), using a subset of ECB as validation and test sets. Then we replaced the TED corpus with sentences from a corset generated from a sample file from ECB, using the same validation and test sets as in the previous experiment and all the same settings. The result? We improved the ECB + TED by 1 absolute BLEU point going from 53.62 to 54.61. The visible results? Some vocabulary improvements, less omissions, better output: 
+
+> **Source: Employment, conduct, fraud prevention and transparency.**
+> Output 1 (ECB + TED): L'ocupazzione, conduzione, prevenzione delle frodi e transparenza.
+> Output2 (ECB + ECB-based corset): Occupazione, condotta, prevenzione delle frodi e transparenza.
+
+> **Source: Please note, however, that a visit date cannot be guaranteed, even if very early notification is given. **
+> Output 1 (ECB + TED): La nota, tuttavia, che la data di visita non può essere garantita, anche se una notifica molto presto.
+> Output 2 (ECB + ECB-based corset): Si prega di notare, tuttavia, che una data di visita non può essere garantita, anche se la notifica è data molto presto. 
+
+We will be looking forward to hearing from your own experience soon!
+
 
 ## Glossary
 
