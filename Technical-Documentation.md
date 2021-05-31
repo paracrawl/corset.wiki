@@ -14,7 +14,7 @@
 - [Deployment](#deployment)
 ## Solr
 
-**Solr** is the search platform used to store and index data from corpora. Each base corpus (i.e.   Paracrawl EN-ES, Paracrawl EN-DE,...) must be stored as a different core/collection in Solr. A special collection (`custom-samples`) must be created to store Corset excerpts for preview.
+**Solr** is the search platform used to store and index data from corpora. Each base corpus, i.e. Paracrawl EN-ES, Paracrawl EN-DE, etc., must be stored as a different core/collection in Solr. A special collection (`custom-samples`) must be created to store corset excerpts for preview.
 
 The Solr schema needed for each collection is the following:
 ```xml
@@ -65,15 +65,15 @@ config=solrconfig.xml
 ### Creating new collections
 
 In order to create a new collection for a new corpus, follow these steps:
-* 1: Go to the web interface of your Solr  instance 
-* 2: Click `Core admin`, and then `Add core`
-* 3: Fill the form in, making sure to point to the  appropiate  `schema.xml` file.
+* 1: Go to the web interface of your Solr instance 
+* 2: Click on `Core admin`, and then `Add core`
+* 3: Fill the form in, pointing to the appropiate `schema.xml` file.
 
 Make sure that `instanceDir` and `dataDir` exist before proceeding.
 
 ## Data
 
-Once your Solr is up, you need to upload your corpora.
+Once your Solr is up, you need to upload one or more base corpora.
 
 Data must be tab-separated, with the following format:
 
@@ -85,7 +85,7 @@ SOURCE_URL  TARGET_URL SOURCE_SENTENCE TARGET_SENTENCE SCORE
 We provide a script to upload you data, called `txt2solr.py`, located at `/scripts`, that is used as follows:
 
 ```
-python3.7 txt2solr.py -c {THE_URL_TO_THE_SOLR_COLLECTION} -p {PREFIX} --liteformat  {YOUR_CORPUS} -u {SOLR_USER} -w {SOLR_PASSWORD}
+python3.7 txt2solr.py -c {THE_URL_TO_THE_SOLR_COLLECTION} -p {PREFIX} --liteformat  {CORPUS_NAME} -u {SOLR_USER} -w {SOLR_PASSWORD}
 ```
 For example:
 
@@ -96,7 +96,7 @@ python3.7 txt2solr.py -c http://localhost:20000/solr/paracrawl-en-es -p EN-ES --
 You can get more information about `txt2solr.py` here:  [[txt2solr.py|txt2solr.py]]
 
 
-The script used in order to select sentences from Solr based in a query text is called `miracle.py`, and is located in  `/scripts`. Learn more about it here: [[Miracle|Miracle]]
+The script used in order to select sentences from Solr based in a query/sample text is called `miracle.py`, and is located in  `/scripts`. Learn more about it here: [[Miracle|Miracle]]
 
 ## Database
 
