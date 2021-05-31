@@ -125,7 +125,7 @@ In case you are an **admin** of Corset (congratulations!) you will be able to se
 
 In this page, you can see the **status** of the machine Corset is running on; for example CPU load, memory usage and disk usage.
 
-You can also see a list of jobs (running or ready), and a form to add new base corpora. When adding **new base corpora**, remember that this form ONLY registers the corpus in the Corset system. You need to add the collection core to Solr by hand (see the [Technical Documentation](Technical Documentation) for further information). Make sure the "Solr collection" matches exactly the name the collection has in your Solr.
+You can also see a list of jobs (running or ready), and a form to add new base corpora. When adding **new base corpora**, remember that this form ONLY registers the corpus in the Corset system. You need to add the collection core to Solr by hand (see the [[Technical Documentation|Technical Documentation]] for further information). Make sure the "Solr collection" matches exactly the name the collection has in your Solr.
 
 ## Using corsets
 
