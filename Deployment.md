@@ -1,6 +1,6 @@
 # Deployment
 
-Corset is distributed as a set of Docker containers which can be managed using the [docker-compose](docker-compose.yaml).
+Corset is distributed as a set of Docker containers which can be managed using [docker-compose](docker-compose.yaml).
 
 ```
 docker-compose up -d
@@ -77,8 +77,8 @@ Some settings for `dp-back` and `dp-front` are defined in `back/app/config.py` a
 
 * `dp-back` settings (`back/app/config.py`):
   * `CORSET_SIZE`: object containing an amount of sentences for each corset size: small, medium and large.
-  * `CORPORA_LINE_LIMIT`: maximum amount of lines to process from user uploaded files
-  * `CORPORA_SAMPLE_SIZE`: maximum amount of lines that will be extracted from a corset to generate its sample
+  * `CORPORA_LINE_LIMIT`: maximum amount of sentences to process from user uploaded files (query corpus/sample text)
+  * `CORPORA_SAMPLE_SIZE`: maximum amount of sentences that will be extracted from a corset to generate an excerpt for preview
 * `dp-front` settings (`front/app/config.py`):
   * `ENABLE_NEW_LOGINS`: if true, lets new users log in. If false, only users that already logged in in the past will be able to sign in.
   * `BANNED_USERS`: list of users that should not be able to log in.
