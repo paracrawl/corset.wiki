@@ -137,13 +137,13 @@ To enhance an MT system: if you need up to 1M parallel sentences that are "simil
 
 On our try, we trained an English-to-Italian systems with ECB corpus and TED talks (up to 500k sentences mixing both), using a subset of ECB as validation and test sets. Then we replaced the TED corpus with sentences from a corset generated from a sample file from ECB, using the same validation and test sets as in the previous experiment and all the same settings. The result? We improved the ECB + TED by 1 absolute BLEU point going from 53.62 to 54.61. Any visible results? Yes, some vocabulary improvements, less omissions, better output in general: 
 
-**Source: Employment, conduct, fraud prevention and transparency.**
-- Output 1 (ECB + TED): L'ocupazzione, conduzione, prevenzione delle frodi e transparenza.
-- Output2 (ECB + ECB-based corset): Occupazione, condotta, prevenzione delle frodi e transparenza.
+- **Source:** Employment, conduct, fraud prevention and transparency.
+- **Output 1 (ECB + TED):** L'ocupazzione, conduzione, prevenzione delle frodi e transparenza.
+- **Output2 (ECB + ECB-based corset):** Occupazione, condotta, prevenzione delle frodi e transparenza.
 
-**Source: Please note, however, that a visit date cannot be guaranteed, even if very early notification is given. **
-- Output 1 (ECB + TED): La nota, tuttavia, che la data di visita non può essere garantita, anche se una notifica molto presto.
-- Output 2 (ECB + ECB-based corset): Si prega di notare, tuttavia, che una data di visita non può essere garantita, anche se la notifica è data molto presto. 
+- **Source:** Please note, however, that a visit date cannot be guaranteed, even if very early notification is given.
+- **Output 1 (ECB + TED):** La nota, tuttavia, che la data di visita non può essere garantita, anche se una notifica molto presto.
+- **Output 2 (ECB + ECB-based corset):** Si prega di notare, tuttavia, che una data di visita non può essere garantita, anche se la notifica è data molto presto. 
 
 We will be looking forward to hearing from your own experience soon!
 
