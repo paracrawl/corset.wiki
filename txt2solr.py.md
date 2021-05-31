@@ -1,4 +1,4 @@
-**txt2solr.py** is a tool in Python that reads TSV files and uploads them to Solr.
+**txt2solr.py** is a tool in Python that reads TSV files and uploads them to a Solr instance.
 
 ## Usage
 
