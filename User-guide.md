@@ -121,7 +121,7 @@ In the table below, "**Shared corsets**", you can see the same information but f
 
 In case you are an **admin** of Corset (congratulations!) you will be able to see the following section:
 
-[[https://github.com/paracrawl/corset/blob/master/images/get.png]]
+[[https://github.com/paracrawl/corset/blob/master/images/admin.png]]
 
 In this page, you can see the **status** of the machine Corset is running on; for example CPU load, memory usage and disk usage.
 
